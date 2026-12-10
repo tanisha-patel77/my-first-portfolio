@@ -1,0 +1,168 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work — Tanisha Patel</title>
+<link rel="stylesheet" href="{% static 'assets/style.css' %}">
+</head>
+<body>
+<div class="curtain"></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="{% url 'home' %}"><div class="mark">T</div><div><span>Tanisha Patel</span><small>software · ai · leadership</small></div></a>
+  <nav class="menu"><a href="{% url 'home' %}">Home</a><a class="active" href="{% url 'work' %}">Work</a><a href="{% url 'about_me' %}">Journey</a><a href="{% url 'contact_me' %}">Contact</a></nav>
+  <div class="avail"><i></i>Open to opportunities</div>
+</div></header>
+
+<main>
+<section class="page-head"><div class="wrap">
+  <div class="eyebrow rv"><b>Work</b> Case studies</div>
+  <h1 class="display rv d1">Selected <span class="italic grad">work.</span></h1>
+  <div class="row rv d2">
+    <p class="lead">Four end-to-end machine learning projects — from raw dataset to trained model to a finished, polished interface people can actually use.</p>
+    <div class="crumbs"><div><b>01</b>Deep learning</div><div><b>02</b>NLP</div><div><b>03</b>Clustering</div><div><b>04</b>Regression</div></div>
+  </div>
+</div></section>
+
+<!-- 01 WIZARD DUEL -->
+<section class="case" id="wizard"><div class="wrap">
+  <div class="case-head rv">
+    <span class="no">01</span>
+    <div><h2>Wizard Duel</h2><p class="tagline">A real-time spell-casting game where a deep neural network reads shapes you draw in the air with your finger.</p></div>
+    <div class="chips" style="max-width:300px;justify-content:flex-end"><span class="chip">TensorFlow / Keras</span><span class="chip">MediaPipe</span><span class="chip">OpenCV</span><span class="chip">NumPy</span><span class="chip">Pygame</span></div>
+  </div>
+  <div class="showcase rv">
+    <div class="chrome"><i></i><i></i><i></i><span class="title">Wizard Duel — by Tanisha Patel</span></div>
+    <div class="screen">
+      <img src="{% static 'img/shots/wizard_play.jpg' %}" alt="Wizard Duel gameplay: drawing a fireball in the air while the enemy archmage charges">
+      <img src="{% static 'img/shots/wizard_title.jpg' %}" alt="Wizard Duel title screen with the five spells">
+      <img src="{% static 'img/shots/wizard_loading.jpg' %}" alt="Wizard Duel loading screen">
+    </div>
+    <div class="thumbs">
+      <button class="thumb"><img src="{% static 'img/shots/wizard_play.jpg' %}" alt=""><span><small>01</small>Live duel</span></button>
+      <button class="thumb"><img src="{% static 'img/shots/wizard_title.jpg' %}" alt=""><span><small>02</small>Spellbook</span></button>
+      <button class="thumb"><img src="{% static 'img/shots/wizard_loading.jpg' %}" alt=""><span><small>03</small>Launch</span></button>
+    </div>
+  </div>
+  <div class="case-info">
+    <div class="card fact rv"><h6>The challenge</h6><p>Recognise a spell drawn shakily in mid-air — instantly, at any size or position — and keep the duel fair while the player is still drawing.</p></div>
+    <div class="card fact rv d1"><h6>My approach</h6><p>MediaPipe tracks 21 hand landmarks at 30 fps. Each stroke is resampled to 32 points, normalised and turned into 126 features, then a deep ANN (256 → 128 → 64) trained on 40,000 Quick, Draw! sketches classifies it live. The enemy runs a second neural network that learns your habits mid-fight and predicts your next spell.</p></div>
+    <div class="card rv d2" style="display:flex;flex-direction:column;gap:22px">
+      <div class="kpis stack3"><div><b>40k</b><small>training drawings</small></div><div><b>5</b><small>spells recognised</small></div><div><b>2</b><small>neural networks</small></div></div>
+      <a class="link-arrow" href="https://github.com/tanisha-patel77" target="_blank">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- 02 SPAMSHIELD -->
+<section class="case" id="spam"><div class="wrap">
+  <div class="case-head rv">
+    <span class="no">02</span>
+    <div><h2>SpamShield</h2><p class="tagline">Paste any email or SMS and find out instantly whether it's spam — and exactly which words gave it away.</p></div>
+    <div class="chips" style="max-width:300px;justify-content:flex-end"><span class="chip">scikit-learn</span><span class="chip">TF-IDF</span><span class="chip">Logistic Regression</span><span class="chip">Tkinter</span></div>
+  </div>
+  <div class="showcase rv">
+    <div class="chrome"><i></i><i></i><i></i><span class="title">SpamShield · Spam Message Detector</span></div>
+    <div class="screen">
+      <img src="{% static 'img/shots/spam_spam.jpg' %}" alt="SpamShield flagging a prize scam as spam with 85% confidence">
+      <img src="{% static 'img/shots/spam_ham.jpg' %}" alt="SpamShield marking a normal message as safe">
+      <img src="{% static 'img/shots/spam_splash.jpg' %}" alt="SpamShield launch screen">
+    </div>
+    <div class="thumbs">
+      <button class="thumb"><img src="{% static 'img/shots/spam_spam.jpg' %}" alt=""><span><small>01</small>Spam detected</span></button>
+      <button class="thumb"><img src="{% static 'img/shots/spam_ham.jpg' %}" alt=""><span><small>02</small>Looks safe</span></button>
+      <button class="thumb"><img src="{% static 'img/shots/spam_splash.jpg' %}" alt=""><span><small>03</small>Launch</span></button>
+    </div>
+  </div>
+  <div class="case-info">
+    <div class="card fact rv"><h6>The challenge</h6><p>Separate real messages from scams using only their words — and explain every decision clearly enough for a non-technical person to trust it.</p></div>
+    <div class="card fact rv d1"><h6>My approach</h6><p>Trained a logistic regression classifier on TF-IDF features from 4,457 messages with an 8,404-word vocabulary. The app highlights the words that pushed the verdict, shows a live spam-o-meter, the strongest spam signals the model learned, and a full confusion matrix on 1,115 unseen test messages.</p></div>
+    <div class="card rv d2" style="display:flex;flex-direction:column;gap:22px">
+      <div class="kpis stack3"><div><b>95.4%</b><small>test accuracy</small></div><div><b>100%</b><small>precision — zero false alarms</small></div><div><b>1,115</b><small>unseen test messages</small></div></div>
+      <a class="link-arrow" href="https://github.com/tanisha-patel77/Spam_shield" target="_blank">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- 03 TEAMSCOPE -->
+<section class="case" id="team"><div class="wrap">
+  <div class="case-head rv">
+    <span class="no">03</span>
+    <div><h2>TeamScope</h2><p class="tagline">Employee segmentation — adjust a profile and watch where that person lands among 1,470 real employees.</p></div>
+    <div class="chips" style="max-width:300px;justify-content:flex-end"><span class="chip">K-Means</span><span class="chip">PCA</span><span class="chip">Elbow method</span><span class="chip">pandas</span><span class="chip">Tkinter</span></div>
+  </div>
+  <div class="showcase rv">
+    <div class="chrome"><i></i><i></i><i></i><span class="title">TeamScope · Employee Segmentation</span></div>
+    <div class="screen">
+      <img src="{% static 'img/shots/team_seasoned.jpg' %}" alt="TeamScope placing an employee in the Seasoned Leaders segment">
+      <img src="{% static 'img/shots/team_rising.jpg' %}" alt="TeamScope placing an employee in the Rising Enthusiasts segment">
+      <img src="{% static 'img/shots/team_splash.jpg' %}" alt="TeamScope launch screen">
+    </div>
+    <div class="thumbs">
+      <button class="thumb"><img src="{% static 'img/shots/team_seasoned.jpg' %}" alt=""><span><small>01</small>Seasoned Leaders</span></button>
+      <button class="thumb"><img src="{% static 'img/shots/team_rising.jpg' %}" alt=""><span><small>02</small>Rising Enthusiasts</span></button>
+      <button class="thumb"><img src="{% static 'img/shots/team_splash.jpg' %}" alt=""><span><small>03</small>Launch</span></button>
+    </div>
+  </div>
+  <div class="case-info">
+    <div class="card fact rv"><h6>The challenge</h6><p>Find natural groups inside a workforce — without any labels — across age, income, satisfaction, involvement, work-life balance and experience.</p>
+      <div class="seg"><span>Loyal Core</span><span>Disengaged Newcomers</span><span>Rising Enthusiasts</span><span>Seasoned Leaders</span></div></div>
+    <div class="card fact rv d1"><h6>My approach</h6><p>Standardised 10 features from the IBM HR Analytics dataset, chose k = 4 with the elbow method and clustered with K-Means. A PCA "employee galaxy" plots everyone in 2-D, a radar chart compares a profile to its segment, and each segment shows its pay, tenure, satisfaction and attrition rate.</p></div>
+    <div class="card rv d2" style="display:flex;flex-direction:column;gap:22px">
+      <div class="kpis stack3"><div><b>1,470</b><small>employees analysed</small></div><div><b>4</b><small>named segments</small></div><div><b>10</b><small>HR features</small></div></div>
+      <a class="link-arrow" href="https://github.com/tanisha-patel77/Team_Scope" target="_blank">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- 04 LANEVISION -->
+<section class="case" id="lane"><div class="wrap">
+  <div class="case-head rv">
+    <span class="no">04</span>
+    <div><h2>LaneVision</h2><p class="tagline">A smart-city traffic predictor with live lane-level forecasts for 94 roads across 6 city zones.</p></div>
+    <div class="chips" style="max-width:300px;justify-content:flex-end"><span class="chip">KNN Regression</span><span class="chip">Feature engineering</span><span class="chip">scikit-learn</span><span class="chip">Tkinter</span></div>
+  </div>
+  <div class="showcase rv">
+    <div class="chrome"><i></i><i></i><i></i><span class="title">LaneVision · Smart City Traffic Predictor</span></div>
+    <div class="screen">
+      <img src="{% static 'img/shots/lane_dash.jpg' %}" alt="LaneVision dashboard predicting busy traffic on road RD_118">
+      <img src="{% static 'img/shots/lane_splash.jpg' %}" alt="LaneVision launch screen with an animated city highway">
+    </div>
+    <div class="thumbs" style="grid-template-columns:repeat(2,1fr)">
+      <button class="thumb"><img src="{% static 'img/shots/lane_dash.jpg' %}" alt=""><span><small>01</small>Live forecast</span></button>
+      <button class="thumb"><img src="{% static 'img/shots/lane_splash.jpg' %}" alt=""><span><small>02</small>Launch</span></button>
+    </div>
+  </div>
+  <div class="case-info">
+    <div class="card fact rv"><h6>The challenge</h6><p>Predict how many vehicles will be on a road at any moment of the week — where 11 pm and midnight must be understood as neighbours, not opposites.</p></div>
+    <div class="card fact rv d1"><h6>My approach</h6><p>Encoded hour and weekday as sine/cosine pairs so time wraps around naturally, one-hot encoded road IDs and trained a distance-weighted KNN regressor (k = 7) on 204,000 records. The dashboard animates the road, ranks the city's busiest roads on a radar and compares predicted vs recorded traffic hour by hour.</p></div>
+    <div class="card rv d2" style="display:flex;flex-direction:column;gap:22px">
+      <div class="kpis stack3"><div><b>90%</b><small>R² on unseen data</small></div><div><b>204k</b><small>traffic records</small></div><div><b>±135</b><small>vehicles typical error</small></div></div>
+      <a class="link-arrow" href="https://github.com/tanisha-patel77/traffic_predictior" target="_blank">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow rv" style="justify-content:center"><b>Next</b> The person behind the projects</div>
+    <h2 class="display rv" style="margin-top:30px">Read my <span class="italic grad">journey.</span></h2>
+    <div class="btns rv" style="margin-top:44px"><a class="btn btn-solid" href="{% url 'about_me' %}">Continue <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="grid">
+    <div><p class="big">Tanisha <span class="italic grad">Patel</span></p><p class="muted" style="margin-top:12px;font-size:14px">Future software engineer · Kigali, Rwanda</p></div>
+    <div><h5>Pages</h5><a href="{% url 'home' %}">Home</a><a href="{% url 'work' %}">Work</a><a href="{% url 'about_me' %}">Journey</a><a href="{% url 'contact_me' %}">Contact</a></div>
+    <div><h5>Featured</h5><a href="https://www.youtube.com/watch?v=taLbVNhGbg0&t=130s" target="_blank">Podcast</a><a href="https://www.instagram.com/path.to.success.school/reel/DZWqLQRMfa7/" target="_blank">Arduino reel</a><a href="https://www.pathtosuccess.co.rw/" target="_blank">School website</a></div>
+    <div><h5>Code</h5><a href="https://github.com/tanisha-patel77" target="_blank">GitHub</a></div>
+  </div>
+  <div class="base"><span>© 2026 Tanisha Patel</span><span>Designed &amp; engineered by me</span></div>
+</div></footer>
+<script src="{% static 'assets/app.js' %}"></script>
+</body>
+</html>
