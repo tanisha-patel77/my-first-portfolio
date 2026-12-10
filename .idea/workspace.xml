@@ -4,12 +4,15 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b98918d3-06bb-4c7c-a341-29f0ee145aa3" name="Changes" comment="updated the index picture">
+    <list default="true" id="b98918d3-06bb-4c7c-a341-29f0ee145aa3" name="Changes" comment="updated contact again again">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myportfolio/static/img.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/myportfolio/static/img_1.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/myportfolio/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/myportfolio/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/settings.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/portfolio/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio/urls.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/templates/portfolio/about_me.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/portfolio/about_me.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/portfolio/contactme.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/portfolio/contactme.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/portfolio/contact_me.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/portfolio/contact_me.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/templates/portfolio/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/portfolio/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -133,7 +136,10 @@
       <workItem from="1792001732520" duration="943000" />
       <workItem from="1792012361367" duration="4789000" />
       <workItem from="1792065237746" duration="1212000" />
-      <workItem from="1792072311452" duration="398000" />
+      <workItem from="1792072311452" duration="1748000" />
+      <workItem from="1793125101061" duration="5000" />
+      <workItem from="1795679961437" duration="45000" />
+      <workItem from="1795680023713" duration="73000" />
     </task>
     <task id="LOCAL-00001" summary="first attempt of a portfolio">
       <option name="closed" value="true" />
@@ -327,7 +333,39 @@
       <option name="project" value="LOCAL" />
       <updated>1792017412821</updated>
     </task>
-    <option name="localTasksCounter" value="25" />
+    <task id="LOCAL-00025" summary="made updates">
+      <option name="closed" value="true" />
+      <created>1792072727410</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1792072727410</updated>
+    </task>
+    <task id="LOCAL-00026" summary="updated contact">
+      <option name="closed" value="true" />
+      <created>1792072854229</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1792072854230</updated>
+    </task>
+    <task id="LOCAL-00027" summary="updated contact again">
+      <option name="closed" value="true" />
+      <created>1792072979013</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1792072979013</updated>
+    </task>
+    <task id="LOCAL-00028" summary="updated contact again again">
+      <option name="closed" value="true" />
+      <created>1792073073572</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1792073073572</updated>
+    </task>
+    <option name="localTasksCounter" value="29" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -353,6 +391,10 @@
     <MESSAGE value="upadate the images since they are not seen" />
     <MESSAGE value="upadate the static thing in the settings" />
     <MESSAGE value="updated the index picture" />
-    <option name="LAST_COMMIT_MESSAGE" value="updated the index picture" />
+    <MESSAGE value="made updates" />
+    <MESSAGE value="updated contact" />
+    <MESSAGE value="updated contact again" />
+    <MESSAGE value="updated contact again again" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated contact again again" />
   </component>
 </project>
