@@ -1,0 +1,159 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journey — Tanisha Patel</title>
+<link rel="stylesheet" href="{% static 'assets/style.css' %}">
+</head>
+<body>
+<div class="curtain"></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="{% url 'home' %}"><div class="mark">T</div><div><span>Tanisha Patel</span><small>software · ai · leadership</small></div></a>
+  <nav class="menu"><a href="{% url 'home' %}">Home</a><a href="{% url 'work' %}">Work</a><a class="active" href="{% url 'about_me' %}">Journey</a><a href="{% url 'contact_me' %}">Contact</a></nav>
+  <div class="avail"><i></i>Open to opportunities</div>
+</div></header>
+
+<main>
+<section class="page-head"><div class="wrap">
+  <div class="eyebrow rv"><b>Journey</b> About · Leadership · Highlights</div>
+  <h1 class="display rv d1">The story <span class="italic grad">so far.</span></h1>
+  <div class="row rv d2">
+    <p class="lead">Three countries, one obsession: computer science — and a habit of stepping up on stage whenever there's a room to lead.</p>
+    <div class="crumbs"><div><b>About</b>who I am</div><div><b>Leadership</b>events</div><div><b>Highlights</b>media</div><div><b>Toolkit</b>skills</div></div>
+  </div>
+</div></section>
+
+<!-- ABOUT -->
+<section class="section wrap" id="about">
+  <div class="story">
+    <div class="portrait rv"><img src="{% static 'img/profile.jpg' %}" alt="Tanisha Patel"></div>
+    <div>
+      <div class="eyebrow rv"><b>01</b> About me</div>
+      <h2 class="h2 rv" style="margin:24px 0 46px">Obsessed with code.<br><span class="italic grad">Driven by people.</span></h2>
+      <p class="drop rv">I am a 17-year-old student living in Rwanda. Born and brought up in Kenya with roots originating from India, my multicultural background gives me a unique perspective on community, leadership, and problem-solving.</p>
+      <p class="rv">My passion for computer science runs deep—everyone at school knows it's my absolute favorite domain! Having scored a <strong>95% A* in IGCSE Computer Science</strong>, I am fully focused on my path to becoming a future software engineer. Beyond theory and code, I love hands-on work: I have configured routers, worked on computer networking, tinkered with hardware like Arduino, and solved complex real-world logic problems.</p>
+      <div class="origins rv"><div><small>Born &amp; raised</small><b>Kenya</b></div><div><small>Roots</small><b>India</b></div><div><small>Living in</small><b>Rwanda</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="section wrap" id="experience" style="padding-top:40px">
+  <div class="sec-top">
+    <div class="rv"><div class="eyebrow"><b>02</b> Leadership &amp; experience</div><h2 class="h2">On stage &amp; <span class="italic grad">behind the scenes.</span></h2></div>
+    <p class="lead rv d1">The events that taught me to organise, represent and communicate. Click any photo to view it full size.</p>
+  </div>
+  <div class="tl">
+    <article class="tl-item rv">
+      <div class="when"><b>Debate</b>School event · Protocol</div>
+      <div>
+        <h3>School Debate — <span class="italic">"We Come to Argue!"</span></h3>
+        <span class="role">◆ Protocol Team</span>
+        <p>Part of the protocol team for the school debate, helping run the session, keep time and keep the event organised from start to finish.</p>
+        <div class="gallery"><figure><img src="{% static 'img/debate1.jpg' %}" alt="Debate event"><figcaption>Debate · 01</figcaption></figure><figure><img src="{% static 'img/debate2.jpg' %}" alt="Debate event"><figcaption>Debate · 02</figcaption></figure></div>
+      </div>
+    </article>
+    <article class="tl-item rv">
+      <div class="when"><b>Inauguration</b>PTS Secondary Campus · Protocol</div>
+      <div>
+        <h3>School Inauguration <span class="italic">Ceremony</span></h3>
+        <span class="role">◆ Protocol Team</span>
+        <p>Served on the protocol team for the official inauguration of the new PTS Secondary Campus — welcoming guests and dignitaries and supporting the ceremony.</p>
+        <div class="gallery"><figure><img class="top" src="{% static 'img/inaug_portrait.jpg' %}" alt="Tanisha at the inauguration"><figcaption>Inauguration · 01</figcaption></figure><figure><img src="{% static 'img/inaug_group.jpg' %}" alt="Protocol team"><figcaption>Inauguration · 02</figcaption></figure></div>
+      </div>
+    </article>
+    <article class="tl-item rv">
+      <div class="when"><b>GHA MUN</b>Model United Nations · Delegate</div>
+      <div>
+        <h3>GHA MUN <span class="italic">Conference</span></h3>
+        <span class="role">◆ Delegate</span>
+        <p>Represented my school as a delegate, debating global issues, drafting resolutions and practising diplomacy with students from other schools.</p>
+        <div class="gallery"><figure><img src="{% static 'img/mun1.jpg' %}" alt="GHA MUN"><figcaption>GHA MUN · 01</figcaption></figure><figure><img src="{% static 'img/mun2.jpg' %}" alt="GHA MUN"><figcaption>GHA MUN · 02</figcaption></figure></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="section wrap" id="highlights" style="padding-top:40px">
+  <div class="sec-top">
+    <div class="rv"><div class="eyebrow"><b>03</b> Highlights</div><h2 class="h2">Highlights &amp; <span class="italic grad">accomplishments.</span></h2></div>
+    <p class="lead rv d1">Building projects and presenting on stage have helped me bridge technical skills with public communication.</p>
+  </div>
+  <div class="hl-grid">
+    <div class="card hl rv">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+      <small>Leadership</small><h3>Public Speaking &amp; MUN</h3>
+      <p>Attended Model United Nations (MUN) and hosted numerous school events. My hosting contributions are proudly featured on the official school website.</p>
+      <a class="link-arrow" href="https://www.pathtosuccess.co.rw/" target="_blank">Visit school website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="card hl rv d1">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></div>
+      <small>Media</small><h3>School Diaries Podcast</h3>
+      <p>Took part in an engaging podcast discussing student experiences and academic life, featured on YouTube.</p>
+      <a class="link-arrow" href="https://www.youtube.com/watch?v=taLbVNhGbg0&t=130s" target="_blank">Watch on YouTube <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="card hl rv d2">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+      <small>Hardware</small><h3>Arduino Speed Simulation</h3>
+      <p>Built a car speed detection simulation inspired by Sophia in Rwanda, blending microcontrollers with programming logic.</p>
+      <a class="link-arrow" href="https://www.instagram.com/path.to.success.school/reel/DZWqLQRMfa7/" target="_blank">Watch Instagram reel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<section class="section wrap" id="skills" style="padding-top:40px">
+  <div class="sec-top">
+    <div class="rv"><div class="eyebrow"><b>04</b> Toolkit</div><h2 class="h2">Skills &amp; <span class="italic grad">focus areas.</span></h2></div>
+  </div>
+  <div class="skills">
+    <div class="card skill rv"><h4>Software &amp; AI</h4><span class="sub">Build</span><ul>
+      <li><span>Python</span><span>core</span></li><li><span>Deep Learning · TensorFlow / Keras</span><span>ann</span></li><li><span>Machine Learning · scikit-learn</span><span>ml</span></li><li><span>Computer Vision · OpenCV, MediaPipe</span><span>cv</span></li><li><span>Django · HTML · Tailwind CSS</span><span>web</span></li></ul></div>
+    <div class="card skill rv d1"><h4>Systems &amp; Hardware</h4><span class="sub">Connect</span><ul>
+      <li><span>IGCSE Computer Science</span><span>95% A*</span></li><li><span>Router Configuration</span><span>net</span></li><li><span>Computer Networking</span><span>net</span></li><li><span>Arduino &amp; Hardware</span><span>iot</span></li><li><span>Logic &amp; problem solving</span><span>core</span></li></ul></div>
+    <div class="card skill rv d2"><h4>Leadership</h4><span class="sub">Communicate</span><ul>
+      <li><span>Public Speaking</span><span>stage</span></li><li><span>Event Hosting</span><span>stage</span></li><li><span>Model United Nations</span><span>mun</span></li><li><span>Protocol &amp; Event Operations</span><span>team</span></li><li><span>Podcasting</span><span>media</span></li></ul></div>
+  </div>
+</section>
+
+<!-- OFF DUTY -->
+<section class="section wrap" style="padding-top:40px">
+  <div class="offduty">
+    <div class="rv"><div class="eyebrow"><b>05</b> Off duty</div><h2 class="h2" style="margin:24px 0 30px">Hobbies &amp; <span class="italic grad">interests.</span></h2>
+      <p>When I am not coding, configuring networks, or speaking on stage, I love staying creative and active. My hobbies include <strong>cooking</strong> up new recipes, <strong>programming</strong> fun projects, <strong>painting</strong>, and playing sports like <strong>basketball, volleyball, and badminton</strong>!</p></div>
+    <div class="hobbies rv d1">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM2 11h2M20 11h2M9 3c0 2 2 2 2 4M14 3c0 2 2 2 2 4"/></svg><span>Cooking</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span>Programming</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2 0-1.5-1.5-1.5-1.5-3s1-2 2.5-2H18a3 3 0 0 0 3-3c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/></svg><span>Painting</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 3 3 9.8 0 12.8M18.4 5.6c-3 3-3 9.8 0 12.8"/></svg><span>Basketball</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 3c-2 4-2 8 0 9s6 1 8.5-2M12 12c-2 1-5 4-5 8.2M12 12c3 1.5 5 4 5 8.2"/></svg><span>Volleyball</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 9l-9 9M15 9l2-6 4 4-6 2zM6 18l-2 2"/><circle cx="18" cy="18" r="2"/></svg><span>Badminton</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow rv" style="justify-content:center"><b>Next</b> Say hello</div>
+    <h2 class="display rv" style="margin-top:30px">Let's <span class="italic grad">talk.</span></h2>
+    <div class="btns rv" style="margin-top:44px"><a class="btn btn-solid" href="{% url 'contact_me' %}">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="grid">
+    <div><p class="big">Tanisha <span class="italic grad">Patel</span></p><p class="muted" style="margin-top:12px;font-size:14px">Future software engineer · Kigali, Rwanda</p></div>
+    <div><h5>Pages</h5><a href="{% url 'home' %}">Home</a><a href="{% url 'work' %}">Work</a><a href="{% url 'about_me' %}">Journey</a><a href="{% url 'contact_me' %}">Contact</a></div>
+    <div><h5>Featured</h5><a href="https://www.youtube.com/watch?v=taLbVNhGbg0&t=130s" target="_blank">Podcast</a><a href="https://www.instagram.com/path.to.success.school/reel/DZWqLQRMfa7/" target="_blank">Arduino reel</a><a href="https://www.pathtosuccess.co.rw/" target="_blank">School website</a></div>
+    <div><h5>Code</h5><a href="https://github.com/tanisha-patel77" target="_blank">GitHub</a></div>
+  </div>
+  <div class="base"><span>© 2026 Tanisha Patel</span><span>Designed &amp; engineered by me</span></div>
+</div></footer>
+<script src="{% static 'assets/app.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanisha Patel — Software Engineer in the making</title>
+<link rel="stylesheet" href="{% static 'assets/style.css' %}">
+</head>
+<body>
+<div class="curtain"></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="{% url 'home' %}"><div class="mark">T</div><div><span>Tanisha Patel</span><small>software · ai · leadership</small></div></a>
+  <nav class="menu"><a class="active" href="{% url 'home' %}">Home</a><a href="{% url 'work' %}">Work</a><a href="{% url 'about_me' %}">Journey</a><a href="{% url 'contact_me' %}">Contact</a></nav>
+  <div class="avail"><i></i>Open to opportunities</div>
+</div></header>
+
+<main>
+<!-- HERO -->
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow"><b>●</b> Portfolio · 2026 edition</div>
+    <h1 class="display" style="margin-top:34px">
+      <span class="line"><span>Tanisha</span></span>
+      <span class="line"><span class="italic grad">Patel.</span></span>
+    </h1>
+    <div class="role-line">&gt; <span class="typed" data-roles='["Future Software Engineer","Deep Learning Developer","Machine Learning Builder","MUN Delegate & Event Host"]'></span><span class="caret"></span></div>
+    <p class="lead" style="max-width:600px">I'm a 17-year-old student living in Rwanda with an unrelenting passion for computer science. Everyone at my school knows how much I love technology—I don't just study code, I build projects, host school events, configure networks, and solve complex problems. With a 95% A* score, I know exactly what I want to do with my future!</p>
+    <div style="display:flex;gap:14px;margin-top:38px;flex-wrap:wrap">
+      <a class="btn btn-solid" href="{% url 'work' %}">View selected work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-line" href="{% url 'about_me' %}">Read my story</a>
+    </div>
+    <div class="hero-meta">
+      <div>IGCSE Comp Sci<b>95% A*</b></div>
+      <div>Based in<b>Kigali</b></div>
+      <div>Projects<b>4 AI / ML</b></div>
+    </div>
+  </div>
+
+  <div class="frame">
+    <svg class="seal" viewBox="0 0 132 132"><circle cx="66" cy="66" r="66"/><defs><path id="c" d="M66,66 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+      <text><textPath href="#c">FUTURE SOFTWARE ENGINEER · KIGALI · RWANDA ·</textPath></text></svg>
+    <div class="seal-core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+    <div class="outline"></div>
+    <div class="img"><img src="{% static 'img/profile.jpg' %}" alt="Tanisha Patel at Akagera National Park"></div>
+    <div class="caption">AKAGERA NATIONAL PARK · RWANDA</div>
+  </div>
+  <div class="scroll-cue"><i></i>SCROLL</div>
+</section>
+
+<div class="marquee"><div class="track">
+  <span>Deep Learning</span><span>Machine Learning</span><span>Computer Vision</span><span>Python</span><span>Django</span><span>Networking</span><span>Public Speaking</span><span>Model UN</span>
+  <span>Deep Learning</span><span>Machine Learning</span><span>Computer Vision</span><span>Python</span><span>Django</span><span>Networking</span><span>Public Speaking</span><span>Model UN</span>
+</div></div>
+
+<!-- STATEMENT -->
+<section class="section wrap">
+  <div class="eyebrow rv"><b>01</b> In short</div>
+  <p class="statement" style="margin-top:40px">Born in Kenya, rooted in India and growing up in Rwanda — I turn a lifelong <em>obsession with computers</em> into real software: neural networks you control with your hand, models that read messages, cluster teams and forecast city traffic.</p>
+  <div class="numbers rv">
+    <div><b class="grad"><span data-count="95">95</span>%</b><small>A* in IGCSE Computer Science</small></div>
+    <div><b><span data-count="4">4</span></b><small>machine learning &amp; deep learning projects shipped</small></div>
+    <div><b><span data-count="40">40</span>k</b><small>drawings my neural network learned from</small></div>
+    <div><b><span data-count="3">3</span></b><small>countries that shaped who I am</small></div>
+  </div>
+</section>
+
+<!-- SELECTED WORK -->
+<section class="section wrap" style="padding-top:40px">
+  <div class="sec-top">
+    <div class="rv"><div class="eyebrow"><b>02</b> Selected work</div><h2 class="h2">Built from <span class="italic grad">curiosity.</span></h2></div>
+    <p class="lead rv d1">Four projects spanning deep learning, natural language processing, unsupervised learning and regression — each with its own interface, data pipeline and evaluation.</p>
+  </div>
+  <div class="plist">
+    <a class="prow rv" data-p="1" href="{% url 'work' %}#wizard"><span class="idx">01</span><h3>Wizard Duel</h3><p>Draw spells in the air — a deep neural network reads them in real time.</p><span class="kind">Deep learning</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+    <a class="prow rv" data-p="2" href="{% url 'work' %}#spam"><span class="idx">02</span><h3>SpamShield</h3><p>Detects spam messages with TF-IDF and logistic regression.</p><span class="kind">NLP</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+    <a class="prow rv" data-p="3" href="{% url 'work' %}#team"><span class="idx">03</span><h3>TeamScope</h3><p>Segments employees into meaningful groups with K-Means.</p><span class="kind">Clustering</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+    <a class="prow rv" data-p="4" href="{% url 'work' %}#lane"><span class="idx">04</span><h3>LaneVision</h3><p>Forecasts smart-city traffic by hour, day and road.</p><span class="kind">Regression</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>
+  </div>
+  <div class="preview-float">
+    <div data-p="1"><img src="{% static 'img/shots/wizard_play.jpg' %}" alt=""></div>
+    <div data-p="2"><img src="{% static 'img/shots/spam_spam.jpg' %}" alt=""></div>
+    <div data-p="3"><img src="{% static 'img/shots/team_seasoned.jpg' %}" alt=""></div>
+    <div data-p="4"><img src="{% static 'img/shots/lane_dash.jpg' %}" alt=""></div>
+  </div>
+  <div style="margin-top:50px" class="rv"><a class="link-arrow" href="{% url 'work' %}">See all case studies <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
+</section>
+
+<!-- LEADERSHIP TEASER -->
+<section class="section wrap" style="padding-top:40px">
+  <div class="sec-top">
+    <div class="rv"><div class="eyebrow"><b>03</b> Beyond the code</div><h2 class="h2">On stage &amp; <span class="italic grad">behind the scenes.</span></h2></div>
+    <p class="lead rv d1">Protocol team at my school's debate and the PTS Secondary Campus inauguration, delegate at GHA MUN, host and podcast guest.</p>
+  </div>
+  <div class="bento">
+    <a class="tile tall rv" href="{% url 'about_me' %}#experience"><img src="{% static 'img/inaug_portrait.jpg' %}" alt="" style="object-position:center 18%"><div class="cap"><small>Protocol team</small><h4>PTS Secondary Campus Inauguration</h4></div></a>
+    <a class="tile rv d1" href="{% url 'about_me' %}#experience"><img src="{% static 'img/mun1.jpg' %}" alt=""><div class="cap"><small>Delegate</small><h4>GHA MUN Conference</h4></div></a>
+    <a class="tile rv d2" href="{% url 'about_me' %}#experience"><img src="{% static 'img/debate2.jpg' %}" alt=""><div class="cap"><small>Protocol team</small><h4>School Debate</h4></div></a>
+    <div class="tile text rv d1"><span class="eyebrow"><b>✦</b> Philosophy</span><p>Great engineers don't just write code — they <span class="italic" style="color:var(--ochre)">communicate</span> it.</p></div>
+    <a class="tile rv d2" href="{% url 'about_me' %}#experience"><img src="{% static 'img/inaug_group.jpg' %}" alt=""><div class="cap"><small>Ceremony</small><h4>Inauguration day</h4></div></a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow rv" style="justify-content:center"><b>04</b> Next chapter</div>
+    <h2 class="display rv" style="margin-top:30px">Let's build<br><span class="italic grad">something great.</span></h2>
+    <p class="lead rv">Open to projects, collaborations and opportunities in computer science and AI.</p>
+    <div class="btns rv"><a class="btn btn-solid" href="{% url 'contact_me' %}">Start a conversation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-line" href="https://github.com/tanisha-patel77" target="_blank">GitHub profile</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="grid">
+    <div><p class="big">Tanisha <span class="italic grad">Patel</span></p><p class="muted" style="margin-top:12px;font-size:14px">Future software engineer · Kigali, Rwanda</p></div>
+    <div><h5>Pages</h5><a href="{% url 'home' %}">Home</a><a href="{% url 'work' %}">Work</a><a href="{% url 'about_me' %}">Journey</a><a href="{% url 'contact_me' %}">Contact</a></div>
+    <div><h5>Featured</h5><a href="https://www.youtube.com/watch?v=taLbVNhGbg0&t=130s" target="_blank">Podcast</a><a href="https://www.instagram.com/path.to.success.school/reel/DZWqLQRMfa7/" target="_blank">Arduino reel</a><a href="https://www.pathtosuccess.co.rw/" target="_blank">School website</a></div>
+    <div><h5>Code</h5><a href="https://github.com/tanisha-patel77" target="_blank">GitHub</a></div>
+  </div>
+  <div class="base"><span>© 2026 Tanisha Patel</span><span>Designed &amp; engineered by me</span></div>
+</div></footer>
+<script src="{% static 'assets/app.js' %}"></script>
+</body>
+</html>

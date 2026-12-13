@@ -1,0 +1,67 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Tanisha Patel</title>
+<link rel="stylesheet" href="{% static 'assets/style.css' %}">
+</head>
+<body>
+<div class="curtain"></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="{% url 'home' %}"><div class="mark">T</div><div><span>Tanisha Patel</span><small>software · ai · leadership</small></div></a>
+  <nav class="menu"><a href="{% url 'home' %}">Home</a><a href="{% url 'work' %}">Work</a><a href="{% url 'about_me' %}">Journey</a><a class="active" href="{% url 'contact_me' %}">Contact</a></nav>
+  <div class="avail"><i></i>Open to opportunities</div>
+</div></header>
+
+<main>
+<section class="page-head"><div class="wrap">
+  <div class="eyebrow rv"><b>Contact</b> Say hello</div>
+  <h1 class="display rv d1">Let's <span class="italic grad">connect.</span></h1>
+  <div class="row rv d2">
+    <p class="lead">Have a project, a collaboration, an event to host or an opportunity in computer science or AI? I'd love to hear about it.</p>
+    <div class="clock"><div><b id="kigali">--:--</b>Kigali time (CAT)</div><div><b>&lt; 48h</b>usual reply</div></div>
+  </div>
+</div></section>
+
+<div class="wrap contact-grid">
+  <div class="rv">
+    <div class="eyebrow" style="margin-bottom:30px"><b>01</b> Direct channels</div>
+    <div class="channels">
+      <a href="mailto:tanishapatel7733@gmail.com"><div><small>Email</small><b>tanishapatel7733@gmail.com</b></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a href="https://github.com/tanisha-patel77" target="_blank"><div><small>GitHub</small><b>tanisha-patel77</b></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a href="https://www.youtube.com/watch?v=taLbVNhGbg0&t=130s" target="_blank"><div><small>Podcast</small><b>School Diaries</b></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a href="https://www.pathtosuccess.co.rw/" target="_blank"><div><small>School</small><b>Path to Success School</b></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+
+  <form class="card rv d1" onsubmit="event.preventDefault();var f=this,t=f.querySelector('input[name=t]:checked+label').textContent;location.href='mailto:tanishapatel7733@gmail.com?subject='+encodeURIComponent(t+' — from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' · '+f.e.value);">
+    <div class="eyebrow" style="margin-bottom:34px"><b>02</b> Send a message</div>
+    <div class="topics">
+      <input type="radio" name="t" id="t1" checked><label for="t1">Collaboration</label>
+      <input type="radio" name="t" id="t2"><label for="t2">Opportunity</label>
+      <input type="radio" name="t" id="t3"><label for="t3">Event / hosting</label>
+      <input type="radio" name="t" id="t4"><label for="t4">Just saying hi</label>
+    </div>
+    <div class="field"><input id="n" name="n" placeholder=" " required><label for="n">Your name</label></div>
+    <div class="field"><input id="e" name="e" type="email" placeholder=" " required><label for="e">Your email</label></div>
+    <div class="field"><textarea id="m" name="m" rows="4" placeholder=" " required></textarea><label for="m">Tell me about it</label></div>
+    <button class="btn btn-solid" style="border:0;font:inherit;font-weight:500">Send message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+</div>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="grid">
+    <div><p class="big">Tanisha <span class="italic grad">Patel</span></p><p class="muted" style="margin-top:12px;font-size:14px">Future software engineer · Kigali, Rwanda</p></div>
+    <div><h5>Pages</h5><a href="{% url 'home' %}">Home</a><a href="{% url 'work' %}">Work</a><a href="{% url 'about_me' %}">Journey</a><a href="{% url 'contact_me' %}">Contact</a></div>
+    <div><h5>Featured</h5><a href="https://www.youtube.com/watch?v=taLbVNhGbg0&t=130s" target="_blank">Podcast</a><a href="https://www.instagram.com/path.to.success.school/reel/DZWqLQRMfa7/" target="_blank">Arduino reel</a><a href="https://www.pathtosuccess.co.rw/" target="_blank">School website</a></div>
+    <div><h5>Code</h5><a href="https://github.com/tanisha-patel77" target="_blank">GitHub</a></div>
+  </div>
+  <div class="base"><span>© 2026 Tanisha Patel</span><span>Designed &amp; engineered by me</span></div>
+</div></footer>
+<script src="{% static 'assets/app.js' %}"></script>
+</body>
+</html>
