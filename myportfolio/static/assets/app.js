@@ -152,3 +152,82 @@
     fire(); setInterval(fire, 4300);
   });
 })();
+
+/* ---------- on-camera stage: muted graded loop + her words timed to the clip ---------- */
+(() => {
+  const stages = [...document.querySelectorAll('.stage')];
+  if (!stages.length) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const show = (box, html) => {
+    const src = document.createElement('div'); src.innerHTML = html;
+    const q = document.createElement('p'); q.className = 'q'; let i = 0;
+    src.childNodes.forEach(n => n.textContent.split(/(\s+)/).forEach(w => {
+      if (!w) return;
+      if (/^\s+$/.test(w)) return q.append(' ');
+      const s = document.createElement('span');
+      s.className = 'w' + (n.nodeType === 1 ? ' em' : '');
+      s.style.transitionDelay = (i++ * 75) + 'ms';
+      s.textContent = w; q.append(s);
+    }));
+    box.querySelectorAll('.q').forEach(o => { o.classList.remove('in'); o.classList.add('out'); setTimeout(() => o.remove(), 500); });
+    box.append(q);
+    requestAnimationFrame(() => requestAnimationFrame(() => q.classList.add('in')));
+  };
+
+  const build = stage => {
+    const { id } = stage.dataset, s = +stage.dataset.start, e = +stage.dataset.end, cut = +stage.dataset.blackout || e;
+    const cues = [...stage.querySelectorAll('.cues li')].map(li => ({ t: +li.dataset.t, html: li.innerHTML }));
+    const box = stage.querySelector('.quote'), bar = stage.querySelector('.prog span');
+    const btn = stage.querySelector('.snd'), label = btn.querySelector('span:last-child');
+    const mount = document.createElement('div'); stage.querySelector('.vid').appendChild(mount);
+    let p, ready = false, visible = true, cur = -1, timer;
+
+    const tick = () => {
+      if (!ready) return;
+      const t = p.getCurrentTime();
+      bar.style.width = Math.max(0, Math.min(1, (t - s) / (e - s))) * 100 + '%';
+      stage.classList.toggle('ending', t >= cut); /* fade to a title card before the camera cuts away */
+      let k = -1; cues.forEach((c, n) => { if (t >= c.t) k = n; });
+      if (k !== cur && k >= 0) { cur = k; show(box, cues[k].html); }
+    };
+    const restart = () => { cur = -1; stage.classList.remove('ending'); p.seekTo(s, true); p.playVideo(); };
+    const setSound = on => {
+      stage.classList.toggle('sound', on);
+      label.textContent = on ? 'Sound on' : 'Hear it';
+      if (on) { p.unMute(); p.setVolume(100); restart(); } else p.mute();
+    };
+
+    p = new YT.Player(mount, {
+      host: 'https://www.youtube-nocookie.com', videoId: id,
+      playerVars: { autoplay: 0, mute: 1, controls: 0, disablekb: 1, fs: 0, rel: 0, playsinline: 1, iv_load_policy: 3, cc_load_policy: 0, modestbranding: 1, start: Math.floor(s), end: Math.ceil(e) },
+      events: {
+        onReady: () => { ready = true; p.mute(); if (visible && !reduce) restart(); },
+        onStateChange: ev => {
+          if (ev.data === YT.PlayerState.PLAYING) { stage.classList.add('live'); clearInterval(timer); timer = setInterval(tick, 100); }
+          if (ev.data === YT.PlayerState.PAUSED) clearInterval(timer);
+          if (ev.data === YT.PlayerState.ENDED) { clearInterval(timer); stage.classList.add('ending'); setTimeout(restart, 1800); }
+        }
+      }
+    });
+
+    btn.addEventListener('click', e => { e.stopPropagation(); if (ready) setSound(!stage.classList.contains('sound')); });
+    stage.addEventListener('click', e => { if (!e.target.closest('a,button') && ready) setSound(!stage.classList.contains('sound')); });
+    new IntersectionObserver(([en]) => {
+      visible = en.isIntersecting;
+      if (!ready) return;
+      if (visible && (!reduce || stage.classList.contains('sound'))) p.playVideo(); else p.pauseVideo();
+    }, { threshold: 0.3 }).observe(stage);
+  };
+
+  /* only load YouTube once a stage gets close to the screen */
+  const go = () => {
+    const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { io.unobserve(en.target); build(en.target); } }), { rootMargin: '300px' });
+    stages.forEach(st => io.observe(st));
+  };
+  if (window.YT && YT.Player) return go();
+  const prev = window.onYouTubeIframeAPIReady;
+  window.onYouTubeIframeAPIReady = () => { prev && prev(); go(); };
+  const tag = document.createElement('script'); tag.src = 'https://www.youtube.com/iframe_api';
+  document.head.appendChild(tag);
+})();

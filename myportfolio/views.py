@@ -13,3 +13,6 @@ def about_me(request):
 
 def contact_me(request):
     return render(request, 'portfolio/contact_me.html')
+
+def media(request):
+    return render(request, 'portfolio/media.html')

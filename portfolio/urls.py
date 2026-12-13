@@ -11,5 +11,7 @@ urlpatterns = [
 
     path('about_me/', views.about_me, name='about_me'),
 
+    path('media/', views.media, name='media'),
+
     path('contact_me/', views.contact_me, name='contact_me'),
 ]
